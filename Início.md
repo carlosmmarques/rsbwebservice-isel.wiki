@@ -8,7 +8,7 @@ A nossa intenção é desenvolver uma aplicação de gestão em 2 camadas fundam
 
 |Fase    |Proposito|Documento|Data Prevista|Data Conclusão|
 |---|---|---|---|---|
-|[Proposta](./Proposta)|Elaboração da Proposta|[Document](https://adeetc.thothapp.com/classes/PS/1516v/LI61D-LI61N/submissions/22650/report)|04-04-2016|31-03-2016|
+|[Proposta](./Proposta)|Elaboração da Proposta|[Document](https://github.com/isel-leic-ps/s1516v39/files/213822/PS1516_PROPOSTA_V6.pdf)|04-04-2016|31-03-2016|
 |[Fase](./#)|Texto|[Document](https://#)| | |
 |[Fase](./#)|Texto|[Document](https://#)| | |
 
