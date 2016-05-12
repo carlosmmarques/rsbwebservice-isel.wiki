@@ -1,4 +1,3 @@
-# Proposta
 Esta secção destina-se a detalhar a fase de preparação da proposta.
 
 ## Identificação do Problema
