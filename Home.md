@@ -2,7 +2,7 @@ Bem vindo ao Wiki do **Projecto de Sistema de Gestão para Corpos de Bombeiros S
  
 Este wiki destina-se a documentar os trabalhos de desenvolvimento deste projecto, no contexto da realização da unidade curricular de Projecto e Seminário realizada no [ISEL](http://www.isel.pt), durante o segundo semestre do ano escolar de 2015/2016.
 
-A nossa intenção é desenvolver uma aplicação de gestão em 2 camadas fundamentais (aplicação cliente e serviço web) em observação das melhores práticas de desenvolvimento de software aprendidas até ao momento.
+A nossa intenção é desenvolver uma aplicação de gestão em 2 camadas - aplicação cliente e serviço web - que atenda à resolução dos problemas de gestão operacional do Regimento de Sapadores Bombeiros.
  
 ## Planeamento e navegação:
 
