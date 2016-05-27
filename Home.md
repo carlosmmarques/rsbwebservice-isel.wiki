@@ -6,7 +6,7 @@ A nossa intenção é desenvolver uma aplicação de gestão em 2 camadas fundam
  
 ## Planeamento e navegação:
 
-|Fase    |Proposito|Documento|Data Prevista|Data Conclusão|
+|Tarefa|Proposito|Documento|Data Prevista|Data Conclusão|
 |---|---|---|---|---|
 |[Proposta](./Proposta)|Elaboração da Proposta|[Documento](https://github.com/isel-leic-ps/s1516v39/files/213822/PS1516_PROPOSTA_V6.pdf)|04-04-2016|31-03-2016|
 |[Levantamento de Requisitos](./LevantamentoRequisitos)|Levantamento de Requisitos|[Documento](https://docs.google.com/document/d/1RbkknJV-I9KfVgA8kjWaxiUbz2BFTiG0iR5eRh6lDOY/edit?usp=sharing)|18-03-2016|30-04-2016|
