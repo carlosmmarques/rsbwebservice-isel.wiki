@@ -5,6 +5,9 @@ Este wiki destina-se a documentar os trabalhos de desenvolvimento deste projecto
 A nossa intenção é desenvolver uma aplicação de gestão em 2 camadas - aplicação cliente e serviço web - que atenda à resolução dos problemas de gestão operacional do Regimento de Sapadores Bombeiros.
  
 ## Planeamento e navegação:
+| column | column |
+|--------|--------|
+|        |        |
 
 |Tarefa|Proposito|Documento|Data Prevista|Data Conclusão|
 |---|---|---|---|---|
